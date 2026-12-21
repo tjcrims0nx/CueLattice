@@ -1,0 +1,51 @@
+[
+  {
+    "repo": "GITenberg/The-Secret-Garden_113",
+    "path": "113.txt",
+    "blob": "9e17d9bb140a1c75f20071b11e3d10219a4510f1",
+    "hash": "5d5bd30cb79d2f9302d99f822cc342f268dcd327d800e0ba3790596b5ef09648",
+    "role": "confirmation"
+  },
+  {
+    "repo": "GITenberg/Black-Beauty_271",
+    "path": "271.txt",
+    "blob": "50ee23496a080420144b461ed40d85c531493866",
+    "hash": "42278e0a14b41855098ccd94472e6f81ecd227ff9a697cb875e2267e63258417",
+    "role": "confirmation"
+  },
+  {
+    "repo": "GITenberg/The-Adventures-of-Tom-Sawyer_74",
+    "path": "74.txt",
+    "blob": "39e01069b321f74c4245df1a0ee5f82a0c591931",
+    "hash": "5efdc59219386fcde4e500a907083ffd12ac51989d095b178605c6256db2b223",
+    "role": "confirmation"
+  },
+  {
+    "repo": "GITenberg/Heidi_1448",
+    "path": "1448.txt",
+    "blob": "dd8633c03470c25112e45c3ff7d7d5b13a8c07fb",
+    "hash": "d13a2349a9958c169db85946c2dc385b17f78e336e7bee04a5dfcee0fb0baaa6",
+    "role": "confirmation"
+  },
+  {
+    "repo": "GITenberg/The-Adventures-of-Pinocchio_500",
+    "path": "500.txt",
+    "blob": "300c9f01635ffe6a468aad1250ae08e22ad770c5",
+    "hash": "79e56806235cb5a774ee8314b5311738777a18e0382c2b4d4650a8dd6ea29ea8",
+    "role": "confirmation"
+  },
+  {
+    "repo": "GITenberg/Treasure-Island_120",
+    "path": "120.txt",
+    "blob": "5489be98377a7b4bac93b55bfb518d17cae6e68b",
+    "hash": "6c37a18a886b4c12eaf4e5ff301813186616c7ee899c268db94eddd433027da7",
+    "role": "confirmation"
+  },
+  {
+    "repo": "GITenberg/Through-the-Looking-Glass_12",
+    "path": "12.txt",
+    "blob": "4a23d60bb40bda76bf4e5b208f7966adc424f094",
+    "hash": "437f45661617ec09cf765e0ba51b90664427c318f9273bd45b907c145f41798f",
+    "role": "confirmation"
+  }
+]

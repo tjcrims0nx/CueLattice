@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "GITenberg/The-Time-Machine_35",
+    "path": "35.txt",
+    "blob": "274f8365792e456d976f64578a4b3a71502db45e",
+    "hash": "e2a41e811f74fba738384f6fdd39d1f426901f5857009bf3977cfb128d348fe4",
+    "role": "fresh"
+  },
+  {
+    "repo": "GITenberg/The-Call-of-the-Wild_215",
+    "path": "215.txt",
+    "blob": "0adde0c2fbe6aa79f50deb7f3579b653aca2742a",
+    "hash": "58df9556f1f2a05e9e227f7f79ee9a763f84eaed70457937e803266d76f471be",
+    "role": "fresh"
+  },
+  {
+    "repo": "GITenberg/The-Secret-Adversary_1155",
+    "path": "1155.txt",
+    "blob": "2d79ea2a6ab59ee053b50297bd788e278287d6c1",
+    "hash": "a2787ebd78b9561c0ce57ced465365ffc618b02f652c9b37942a2a9214eeeee3",
+    "role": "fresh"
+  },
+  {
+    "repo": "GITenberg/A-Christmas-Carol_46",
+    "path": "46.txt",
+    "blob": "965b5e85a21b935941469b28dd525b9d89baed0d",
+    "hash": "356d81f90b75ced2cd8ce711b3e8e844b3950b4770ce344ec87da0672bc38558",
+    "role": "fresh"
+  },
+  {
+    "repo": "GITenberg/The-Sign-of-the-Four_2097",
+    "path": "2097.txt",
+    "blob": "987fdb5b3ad269a95fc64caa7518ab9d7e062583",
+    "hash": "940b404710fc5cc8b3e9b4d19f91c12d8b1657f960eda9dea65a049b3ca05220",
+    "role": "fresh"
+  },
+  {
+    "repo": "GITenberg/The-Merry-Adventures-of-Robin-Hood_964",
+    "path": "964.txt",
+    "blob": "f6dd1312724ec01dd7b902e10393a58da51d4e0a",
+    "hash": "c6034a143353fa8eb9c241b1d2aa2aff6d59f10579513e102aeb2d969ed65300",
+    "role": "fresh"
+  },
+  {
+    "repo": "GITenberg/The-Scarlet-Letter_25344",
+    "path": "25344.txt",
+    "blob": "710c21136baead8c3a1074ee420484ec22e290e8",
+    "hash": "67734c3d8afae5582b7b9e924e909c73ebd35fda9969e0f06f47e69b62cc7f18",
+    "role": "fresh"
+  },
+  {
+    "repo": "GITenberg/The-Hound-of-the-Baskervilles_2852",
+    "path": "2852.txt",
+    "blob": "3ca30e64f07bdd25902e6cae1baa29a5c33fb3da",
+    "hash": "f128d1476b176d1273da92aa0394dc55ad605995a914c83c3464a52f226f3b46",
+    "role": "fresh"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "GITenberg/The-Island-of-Doctor-Moreau_159",
+    "path": "159.txt",
+    "blob": "e5c39a20aeb63f8de8ad6e0d1f89f586be6707b1",
+    "hash": "d3d351be177ff9ded031f260f5872988f782808ac3119389dbea0252d02e3d57",
+    "role": "test"
+  },
+  {
+    "repo": "GITenberg/The-Lost-World_139",
+    "path": "139.txt",
+    "blob": "033566a5f237be85e523a76f6eaa7cb64a42f398",
+    "hash": "f6b39bd6c79270d117e0a4e9a8814628e4185d356a0a6d6bd7116e74c389b7d5",
+    "role": "test"
+  },
+  {
+    "repo": "GITenberg/The-Jungle_140",
+    "path": "140.txt",
+    "blob": "ff0cf14b88f2bbeddf23242256b5b81a345a033b",
+    "hash": "730ddfa2ce1533fead46b8c8c3c01a3bd62177d420048359936dcaf75c701cc8",
+    "role": "test"
+  },
+  {
+    "repo": "GITenberg/Emma_158",
+    "path": "158.txt",
+    "blob": "619ef5737aeac77910fb0c77716ec216a0b2c108",
+    "hash": "1db38633b6135805b4ca4b874ec5ced5be608ac3c3138cdae6019fc346d633a2",
+    "role": "test"
+  },
+  {
+    "repo": "GITenberg/Little-Women_514",
+    "path": "514.txt",
+    "blob": "c2d745afb9c9cd3a16346b0e905c7065684f1e3d",
+    "hash": "b20d98130841548c2137476e18fb1fe3bc7d666202985cafa09b5e02e54f7d7f",
+    "role": "test"
+  },
+  {
+    "repo": "GITenberg/Great-Expectations_1400",
+    "path": "1400.txt",
+    "blob": "344f6b75b5132d90a96d023b55127b9ea9387130",
+    "hash": "64cd8797f6439d21be03154b8e3e97c4fe8c0df6f032a98871a5554c0621c500",
+    "role": "test"
+  },
+  {
+    "repo": "GITenberg/The-Count-of-Monte-Cristo_1184",
+    "path": "1184.txt",
+    "blob": "83df4dccfdc069470ca8495f21421078b85e9ab7",
+    "hash": "5ece5c0e4543ece87b9a8bfd7bc84ca99b743b578fe49c8f278555a02dfabea0",
+    "role": "test"
+  },
+  {
+    "repo": "GITenberg/Moby-Dick--Or-The-Whale_2701",
+    "path": "2701.txt",
+    "blob": "1c00afd1a06e84018890e5e021b5551b96328bcd",
+    "hash": "f17ab08e0ad8c6e43d1e85e3cdae4e1b617ae35069cee7db8dcd457c87b1ec76",
+    "role": "test"
+  }
+]

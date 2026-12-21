@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+assets/
+corpus/
+cache/*
+!cache/*-counts.npz
+!cache/*-test-tokens.npz
+*.log

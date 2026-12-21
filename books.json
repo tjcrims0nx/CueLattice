@@ -1,0 +1,37 @@
+[
+  {
+    "repo": "GITenberg/The-Wonderful-Wizard-of-Oz_55",
+    "path": "55.txt",
+    "blob": "4d978dfeb6b30ead21f73beca1eb51d8cb9686cc",
+    "hash": "18274f31ae11aea07ea9b4f707998636c6f75d784c60d7e8fea0b4d5c2d77af6",
+    "role": "fit"
+  },
+  {
+    "repo": "GITenberg/Peter-Pan_16",
+    "path": "16.txt",
+    "blob": "d8e2ec697a91d9d616f48fc5c458553705532f95",
+    "hash": "56a19f995da9bfb5f1cb6a780ade6355f666de3c74eddbc4591355df18eccb3c",
+    "role": "dev"
+  },
+  {
+    "repo": "GITenberg/The-Wind-in-the-Willows_289",
+    "path": "289.txt",
+    "blob": "e8c7bb10ab62c8002a2a8f6a3770e321f9f1ee32",
+    "hash": "04794195e8a2cff4f17166a4e9dcade01dca6b8b2b6e85cc1a8b7be1fe319e98",
+    "role": "calibration"
+  },
+  {
+    "repo": "GITenberg/Grimms-Fairy-Tales_2591",
+    "path": "2591.txt",
+    "blob": "b2f4a0c3e9d68dd950c224ba975042e3e091401a",
+    "hash": "8ade9aa3b46666387eff9703a32faf14c9bf7a79c787207cfe5fa59fd4c2c8fd",
+    "role": "calibration"
+  },
+  {
+    "repo": "GITenberg/The-Jungle-Book_236",
+    "path": "236.txt",
+    "blob": "85347561faf313a5c3988cf8928f13fd09cf26da",
+    "hash": "e78970f1aa6734f575b0721616424b7253060df1d81f82c513f34ae07cca0282",
+    "role": "calibration"
+  }
+]

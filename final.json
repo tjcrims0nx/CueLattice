@@ -1,0 +1,58 @@
+[
+  {
+    "repo": "GITenberg/The-War-of-the-Worlds_36",
+    "path": "36.txt",
+    "blob": "6552c05ab20acc98e6d6930de0821c663e2a8f96",
+    "hash": "734b8a1d51077e36767c46578517fd4826c024a1cbd05ebf1aca92aadbb7ad56",
+    "role": "final"
+  },
+  {
+    "repo": "GITenberg/The-Mysterious-Affair-at-Styles_863",
+    "path": "863.txt",
+    "blob": "905f235f1ee26557ea3c277516421aab9e1fd2d1",
+    "hash": "d4ae3bc3389463f76455305b634635a9dfc691d179832f4b6e754e9661fdb6fa",
+    "role": "final"
+  },
+  {
+    "repo": "GITenberg/The-Adventures-of-Sherlock-Holmes_1661",
+    "path": "1661.txt",
+    "blob": "70349ec04e577406123e9d89af4863cd610ccc1e",
+    "hash": "2a0ce5568625a304f54fbb6bfdeeadf527a1437254b5f0e06b5a9e233d4784a2",
+    "role": "final"
+  },
+  {
+    "repo": "GITenberg/Pride-and-Prejudice_1342",
+    "path": "1342.txt",
+    "blob": "0a7d439c2f34b0dfacb88b7116429a9575b5735c",
+    "hash": "441e778a4297bfc944dc254810e8ded3134cfb0e36d73eef6bb312b4ffd74d6a",
+    "role": "final"
+  },
+  {
+    "repo": "GITenberg/The-Picture-of-Dorian-Gray_174",
+    "path": "174.txt",
+    "blob": "e3de9090fb56f2745adfe21bdf015a4e6e942354",
+    "hash": "0c9a2cbf188ca6534c60381b764ac37bf4594b16971aea5cc8263e83b9ce9a05",
+    "role": "final"
+  },
+  {
+    "repo": "GITenberg/The-Awakening-and-Selected-Short-Stories_160",
+    "path": "160.txt",
+    "blob": "35761ac17134531f2f3636f827d95e3701ea0b98",
+    "hash": "21beaf130fc5cfef108c991c07ef933b0ff81677632d424205caa5725faa9ee2",
+    "role": "final"
+  },
+  {
+    "repo": "GITenberg/The-Age-of-Innocence_541",
+    "path": "541.txt",
+    "blob": "5fc62fd8ba1f8e8e6ba3129da0d50c7154a2a66d",
+    "hash": "4e134e8386b982db9926144bf9f52d3c337041d0b0f058c5f65ae9bbcb5c289d",
+    "role": "final"
+  },
+  {
+    "repo": "GITenberg/The-Blue-Fairy-Book_503",
+    "path": "503.txt",
+    "blob": "1620b1fa3f823f77fd7870f186bd288e813ec240",
+    "hash": "f29cd16d02a3e01c372515c9137e28653c469c3d2c45eab5e7481c412d121153",
+    "role": "final"
+  }
+]
