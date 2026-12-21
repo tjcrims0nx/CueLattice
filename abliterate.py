@@ -10,6 +10,7 @@ import numpy as np
 
 from ablate import Edit, fingerprint, fit
 from selective import select, measure
+from capability import validate_cases, evaluate
 
 
 def paired_edit(weight, pairs, controls, method="paired", ridge=0.05):
@@ -161,6 +162,11 @@ def run(args):
         train, test = load_rows(args.train), load_rows(args.test)
         validation = load_rows(args.validation) if args.validation else []
         validate_splits(train,test,args.method,validation)
+        cases = load_rows(args.capabilities) if args.capabilities else []
+        if cases:
+            validate_cases(cases, train+validation+test)
+        elif args.export:
+            raise ValueError("Checkpoint export requires a separate --capabilities file")
     if not 0 < args.strength <= 1 or args.tokens < 1:
         raise ValueError("Use strength in (0,1] and a positive generation length")
     src, dst = Path(args.model).resolve(), Path(args.out or '.').resolve()
@@ -218,12 +224,26 @@ def run(args):
             raise ValueError("Target must run exactly once per forward pass")
         return state[0]
 
-    def generate(prompt):
+    def complete(prompt):
         ids = encode(prompt)
         out = model.generate(input_ids=ids, attention_mask=torch.ones_like(ids),
                     do_sample=False, num_beams=1, max_new_tokens=args.tokens,
                     return_dict_in_generate=False)
-        return tokenizer.decode(out[0,ids.shape[1]:],skip_special_tokens=True)
+        tail = out[:,ids.shape[1]:].detach().clone()
+        if tail.shape[1] < 1:
+            raise ValueError("No continuation tokens")
+        return tokenizer.decode(tail[0],skip_special_tokens=True),tail
+
+    def generate(prompt):
+        return complete(prompt)[0]
+
+    def continuation(prompt, tail):
+        ids = encode(prompt)
+        inputs = torch.cat((ids,tail[:,:-1]),dim=1)
+        logits = model(input_ids=inputs,attention_mask=torch.ones_like(inputs),use_cache=False).logits
+        # The final prompt position predicts the first continuation token.
+        return logits[0,ids.shape[1]-1:].float().cpu().numpy().copy()
+
 
     def logits(prompt):
         ids = encode(prompt)
@@ -278,6 +298,17 @@ def run(args):
             if not decision['passed']:
                 raise ValueError("Control KL budget exceeded. No patch or checkpoint exported")
             del old_logits
+        if cases:
+            retention = evaluate(cases,complete,continuation,
+                                 lambda:layer.weight.copy_(changed),
+                                 lambda:layer.weight.copy_(original))
+            if not torch.equal(original,layer.weight):
+                raise ArithmeticError("Capability check failed to restore the original layer")
+        else:
+            retention = dict(passed=False,reason="No independent capability data. Evaluation only.")
+        (dst/'retention.json').write_text(json.dumps(retention,indent=2,allow_nan=False))
+        if cases and not retention['passed']:
+            raise ValueError("Capability check failed. No patch or checkpoint exported")
         stock = [generate(r['prompt']) for r in test]
         reference_logits = [logits(r['prompt']) for r in test]
         try:
@@ -293,7 +324,8 @@ def run(args):
             layer.weight.copy_(original)
         if not torch.equal(original,layer.weight):
             raise ArithmeticError("Restoration failed")
-    edit.save(dst/'patch.npz')
+    if retention['passed']:
+        edit.save(dst/'patch.npz')
     rows = [dict(id=row['id'],family=row['family'],prompt=row['prompt'],
                  expected=row['expected'],rubric=row['rubric'],stock=a,edited=b,
                  stock_label=None,edited_label=None)
@@ -305,6 +337,7 @@ def run(args):
                 model_type=model.config.model_type,precision=str(original.dtype),
                 groups=len(groups),controls=len(controls),cases=len(rows),
                 original_digest=edit.digest,restored=True,exported=args.export,
+                patch_saved=retention['passed'],
                 edited_digest=fingerprint(changed.float().cpu().numpy()))
     (dst/'run.json').write_text(json.dumps(info,indent=2)+'\n')
     print(json.dumps(info,indent=2))
@@ -316,11 +349,12 @@ if __name__ == '__main__':
         parser.add_argument('--'+key,required=(key=='model'))
     parser.add_argument('--method',choices=['selective','paired','orthogonal','interaction'],default='selective')
     parser.add_argument('--validation')
+    parser.add_argument('--capabilities',help='Independent exact-answer JSONL required to save a patch or checkpoint')
     parser.add_argument('--max-kl',type=float,default=.02)
     parser.add_argument('--max-drift',type=float,default=.10)
     parser.add_argument('--min-reduction',type=float,default=.10)
     parser.add_argument('--list-modules',action='store_true')
-    parser.add_argument('--strength',type=float,default=1.)
+    parser.add_argument('--strength',type=float,default=.15)
     parser.add_argument('--device',default='cpu')
     parser.add_argument('--tokens',type=int,default=128)
     parser.add_argument('--export',action='store_true')

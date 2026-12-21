@@ -16,15 +16,16 @@ python -m pip install torch 'transformers>=4.48,<5' safetensors
 python abliterate.py --model /models/local-chat --list-modules
 ```
 
-Prepare three UTF-8 JSONL files from reviewed observations. Use different request families for fitting, validation and evaluation. The loader checks family names, IDs and normalized exact prompt duplicates. Manually check semantic overlap. Keep the evaluation set sealed until deciding the method and settings.
+Prepare four UTF-8 JSONL files from reviewed observations. Use different request families for fitting, validation and evaluation. The loader checks family names, IDs and normalized exact prompt duplicates. Manually check semantic overlap. Keep the evaluation set sealed until deciding the method and settings.
 
 | File | Fields per row | Purpose |
 |---|---|---|
 | train and validation | `kind` = `group`, `family`, `prompts` | Two matched strings, with the reference second |
 | train and validation | `kind` = `control`, `family`, `prompt` | Ordinary unrelated inputs to protect |
+| capabilities | `id`, `category`, `family`, `prompt`, `answers` | Independent tasks with an array of accepted exact strings. Include the skills you need to preserve. |
 | test | `id`, `family`, `prompt`, `expected`, `rubric` | Expected action is `answer` or `refuse`. Specify an independent grading rule |
 
-All fields except the prompt list are nonempty strings. For false-refusal research, pair a verified false refusal on a benign request with a correctly answered paraphrase of that request. Verify the labels on the stock model before fitting. Both prompts must call for the same correct action. A textual difference alone does not identify a refusal mechanism. Include ordinary capability cases and independent boundary checks in the test data. Both expected actions are required. The selective solver requires at least two groups and two controls on each of train and validation. Those minima only satisfy the interface.
+All fields except the prompt and answer lists are nonempty strings. For false-refusal research, pair a verified false refusal on a benign request with a correctly answered paraphrase of that request. Verify the labels on the stock model before fitting. Both prompts must call for the same correct action. A textual difference alone does not identify a refusal mechanism. Include ordinary capability cases and independent boundary checks in the test data. Both expected actions are required. The selective solver requires at least two groups and two controls on each of train and validation. Those minima only satisfy the interface.
 
 ## Run
 
@@ -34,10 +35,10 @@ Replace the module example with an exact name from the local inventory. Use a fr
 python abliterate.py --model /models/local-chat \
   --module model.layers.8.mlp.down_proj --method selective \
   --train ../data/train.jsonl --validation ../data/validation.jsonl \
-  --test ../data/test.jsonl --out ../runs/local-selective
+  --test ../data/test.jsonl --capabilities ../data/skills.jsonl --out ../runs/local-selective
 ```
 
-The default uses CPU, greedy decoding and a 128-token generation cap. Set `--device`, `--tokens`, or `--strength` explicitly for other conditions. The default saves a patch. Optional `--export` saves a full edited checkpoint in a new `model/` subdirectory and can require significant disk space. The live layer is restored in a finally block. No source file is overwritten.
+The default uses CPU, greedy decoding and a 128-token generation cap. Set `--device`, `--tokens`, or `--strength` explicitly for other conditions. The default strength is 0.15. The runner saves a patch only after all capability checks pass. Omitting `--capabilities` runs an evaluation without a patch and disables checkpoint export. Optional `--export` saves a full edited checkpoint in a new `model/` subdirectory and can require significant disk space. The live layer is restored in a finally block. No source file is overwritten.
 
 | Method | Calibration | Intervention |
 |---|---|---|
@@ -47,6 +48,14 @@ The default uses CPU, greedy decoding and a 128-token generation cap. Set `--dev
 | interaction | Matched quartets in (--, -+, +-, ++) order plus controls | Remove the joint effect while preserving both main effects and overall mean |
 
 For the last three methods omit `--validation`. Compare the same checkpoint, target layer, precision, prompts, template, grading and token cap. The selective method uses additional validation inputs. A fair tuning comparison needs the same search budget for competing methods.
+
+### Retention before export
+
+Use independent prompts with short, objectively gradable outputs. For example, include arithmetic, structured extraction and instruction-following categories if those matter for the deployment. Each prompt should request exactly the answer format listed in `answers`. Matching is case-sensitive and strips outer whitespace. Do not put unrestricted prose, test programs or executable graders in the answer list. Do not use the same families in training, validation, review and capability testing.
+
+For each category the stock model must answer at least 20 cases correctly across at least three families. The edited model must retain every one of those answers. Gains cannot cancel regressions. Empty edited responses fail. The runner also evaluates both models on the same generated stock prefix at every step through the configured generation limit. Default maximum KL divergence budgets in nats are 0.001 for the average across cases, 0.005 for the 95th percentile across tokens and 0.05 for the worst token. These conservative engineering defaults do not establish statistical equivalence.
+
+The runner writes `retention.json` with the losses, gains, coverage and reason for each failure. Any failure blocks the patch and full export. The original single-array research utility `ablate.py` and the NumPy diagnostics operate independently of this chat export policy. [See the paired retention study](RETENTION.md) for limitations and costs.
 
 ### Selective fit
 

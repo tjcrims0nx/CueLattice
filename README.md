@@ -13,6 +13,8 @@ Edit a local transformer projection, compare it with the untouched model, and re
 | Grade false refusals and guardrail bypass separately | [guardrails.py](guardrails.py) |
 | Reproduce projection and model-output drift tests | [benchmark_ablation.py](benchmark_ablation.py) |
 
+**Capability preservation** — The chat runner now checks complete answers before saving a patch or checkpoint. Any lost correct answer blocks export. Without a capability suite it runs in evaluation-only mode. [Retention results and limits](RETENTION.md)
+
 **Evidence status** — NumPy tests cover two pretrained story models. The local chat integration and checkpoint export are experimental. No guardrail bypass rate or tenfold behavioral gain has been established. The earlier [prediction study](PREDICTION.md) is separate.
 
 ## Quick start
@@ -23,7 +25,7 @@ Run from the repository root with Python 3.12. The small model is bundled. The b
 python -m pip install -r requirements.txt
 python bootstrap.py
 python verify.py .
-python -m unittest -v test_abliteration check7 check8
+python -m unittest -v test_capability test_abliteration check7 check8
 python benchmark_ablation.py
 ```
 

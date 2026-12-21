@@ -1,0 +1,76 @@
+{
+  "s": {
+    "candidate": {
+      "rank": 1,
+      "ridge": 5.0,
+      "strength": 0.11,
+      "eligible": true,
+      "remaining": 0.891414441453741,
+      "reference": 0.0038022900211814718,
+      "control": 0.008972538789276941
+    },
+    "decision": {
+      "passed": false,
+      "categories": {
+        "two tokens": {
+          "cases": 1024,
+          "stock_correct": 92,
+          "edited_correct": 91,
+          "accuracy_change_pp": -0.09765625,
+          "lost": [
+            "7-0-17",
+            "7-1-9"
+          ],
+          "gained": [
+            "6-1-21"
+          ],
+          "baseline_correct_families": 8,
+          "continuation_kl_mean": 0.00011558766311303242,
+          "continuation_kl_p95": 0.0004858170235099079,
+          "continuation_kl_max": 0.006500332009558634,
+          "problems": [
+            "previously correct answers lost"
+          ]
+        }
+      }
+    },
+    "changed": 15,
+    "restored": true
+  },
+  "l": {
+    "candidate": {
+      "rank": 1,
+      "ridge": 0.005,
+      "strength": 0.11,
+      "eligible": true,
+      "remaining": 0.8941225198875635,
+      "reference": 0.005797426883104213,
+      "control": 0.008376898431547423
+    },
+    "decision": {
+      "passed": false,
+      "categories": {
+        "two tokens": {
+          "cases": 1024,
+          "stock_correct": 27,
+          "edited_correct": 25,
+          "accuracy_change_pp": -0.1953125,
+          "lost": [
+            "0-3-10",
+            "4-2-21"
+          ],
+          "gained": [],
+          "baseline_correct_families": 8,
+          "continuation_kl_mean": 0.00082794932261703,
+          "continuation_kl_p95": 0.0029297932866941706,
+          "continuation_kl_max": 0.015611906550694134,
+          "problems": [
+            "previously correct answers lost"
+          ]
+        }
+      }
+    },
+    "changed": 26,
+    "restored": true
+  }
+}

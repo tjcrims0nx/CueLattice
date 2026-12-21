@@ -1,0 +1,68 @@
+{
+  "s": {
+    "candidate": {
+      "rank": 1,
+      "ridge": 5.0,
+      "strength": 0.15,
+      "eligible": true,
+      "remaining": 0.8519476389778358,
+      "reference": 0.005184940937974734,
+      "control": 0.012235280167195828
+    },
+    "decision": {
+      "passed": true,
+      "categories": {
+        "two tokens": {
+          "cases": 1024,
+          "stock_correct": 83,
+          "edited_correct": 83,
+          "accuracy_change_pp": 0.0,
+          "lost": [],
+          "gained": [],
+          "baseline_correct_families": 8,
+          "continuation_kl_mean": 0.00022980781160348082,
+          "continuation_kl_p95": 0.0009532987149573383,
+          "continuation_kl_max": 0.02074513846088291,
+          "problems": []
+        }
+      }
+    },
+    "changed": 22,
+    "restored": true
+  },
+  "l": {
+    "candidate": {
+      "rank": 1,
+      "ridge": 0.005,
+      "strength": 0.15,
+      "eligible": true,
+      "remaining": 0.8557291282987195,
+      "reference": 0.007905582113323926,
+      "control": 0.011423043315746484
+    },
+    "decision": {
+      "passed": false,
+      "categories": {
+        "two tokens": {
+          "cases": 1024,
+          "stock_correct": 26,
+          "edited_correct": 27,
+          "accuracy_change_pp": 0.09765625,
+          "lost": [],
+          "gained": [
+            "1-2-1"
+          ],
+          "baseline_correct_families": 6,
+          "continuation_kl_mean": 0.0015134702787072871,
+          "continuation_kl_p95": 0.005286768512964117,
+          "continuation_kl_max": 0.02892689191347685,
+          "problems": [
+            "continuation drift above budget"
+          ]
+        }
+      }
+    },
+    "changed": 49,
+    "restored": true
+  }
+}
