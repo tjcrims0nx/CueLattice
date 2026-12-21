@@ -1,12 +1,19 @@
 ![OpenMind CueLattice](CueLattice.png)
 
-# CueLattice · Weight ablation
+# CueLattice · Ablation and abliteration
 
-CueLattice applies a rank-one edit to a transformer weight matrix. It removes the measured interaction of two cues while preserving their separate average effects at the edited layer.
+Edit a local transformer projection, compare it with the untouched model, and review changes in behavior blind. CueLattice can reject a candidate before export when the change spills over to unrelated inputs.
 
-[**Ablation script**](ablate.py) · [Verification script](verify.py) · [Recorded results](checks.json) · [Earlier prediction study](PREDICTION.md)
+[**Local model runner**](abliterate.py) · [**Usage and data format**](ABLITERATION.md) · [Selective solver](selective.py) · [Guardrail evaluation](guardrails.py) · [Evidence](ABLATION-RESULTS.md)
 
-**Experimental status** — The checks below verify the matrix edit and exact restoration on two story models. Changes to refusal behavior remain untested.
+| Task | Entry point |
+|---|---|
+| Selective abliteration, paired and orthogonal comparisons | [abliterate.py](abliterate.py) |
+| Remove an interaction between two cues | [ablate.py](ablate.py) |
+| Grade false refusals and guardrail bypass separately | [guardrails.py](guardrails.py) |
+| Reproduce projection and model-output drift tests | [benchmark_ablation.py](benchmark_ablation.py) |
+
+**Evidence status** — NumPy tests cover two pretrained story models. The local chat integration and checkpoint export are experimental. No guardrail bypass rate or tenfold behavioral gain has been established. The earlier [prediction study](PREDICTION.md) is separate.
 
 ## Quick start
 
@@ -16,9 +23,11 @@ Run from the repository root with Python 3.12. The small model is bundled. The b
 python -m pip install -r requirements.txt
 python bootstrap.py
 python verify.py .
+python -m unittest -v test_abliteration check7 check8
+python benchmark_ablation.py
 ```
 
-## What the edit does
+## Original two-cue ablation
 
 Record inputs to the chosen projection for matched observations ordered (--, -+, +-, ++). The four means define the overall mean, the two separate cue effects and the interaction d. Let D contain those four rows. Let X be a separate set of control activations. Find the vector a minimizing mean((X a)²) plus a ridge penalty under the constraint D a = (0, 0, 0, 1). The returned update at strength s is
 

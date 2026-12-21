@@ -1,0 +1,2952 @@
+{
+  "s": {
+    "test": {
+      "pairs": [
+        96,
+        96,
+        96
+      ],
+      "controls": [
+        128,
+        128,
+        128
+      ],
+      "orthogonal": {
+        "remaining": 0.11843927499534565,
+        "reference": 0.4716203609790629,
+        "control": 0.13772621483757275,
+        "control_kl": 0.017863499470934418,
+        "control_kl_p95": 0.05750275247621598,
+        "top_changed": 5
+      },
+      "paired": {
+        "remaining": 0.11855427747322796,
+        "reference": 0.5154111873971837,
+        "control": 0.09503977439639681,
+        "control_kl": 0.00916534414397854,
+        "control_kl_p95": 0.027433132604740156,
+        "top_changed": 8
+      },
+      "anchor": {
+        "remaining": 0.11978699863010485,
+        "reference": 0.0364498309043848,
+        "control": 0.1031844009209343,
+        "control_kl": 0.010091828956701264,
+        "control_kl_p95": 0.0421996198649149,
+        "top_changed": 8
+      },
+      "strict_index": 27,
+      "strict": {
+        "remaining": 0.11953511347297995,
+        "reference": 0.032891763695331,
+        "control": 0.10373807532388425,
+        "control_kl": 0.010590756298314085,
+        "control_kl_p95": 0.04411596093248006,
+        "top_changed": 8
+      },
+      "search": {
+        "selected": 39,
+        "trials": [
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7506082435126211,
+            "reference": 0.004954874420215151,
+            "control": 0.03372544303399445
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5020265376849293,
+            "reference": 0.009909748840430303,
+            "control": 0.0674508860679889
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25661981204194945,
+            "reference": 0.014864623260645452,
+            "control": 0.10117632910198335
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06987120584823059,
+            "reference": 0.019819497680860602,
+            "control": 0.1349017721359778
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7500465790338483,
+            "reference": 0.014584460219281668,
+            "control": 0.06437493455170265
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5006594244724167,
+            "reference": 0.029168920438563336,
+            "control": 0.1287498691034053
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2535152180402959,
+            "reference": 0.043753380657845,
+            "control": 0.1931248036551079
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.05831114915074397,
+            "reference": 0.05833784087712667,
+            "control": 0.2574997382068106
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": false,
+            "remaining": 0.743836532289885,
+            "reference": 0.05675992344369781,
+            "control": 0.14915600152147962
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.489331792042966,
+            "reference": 0.11351984688739561,
+            "control": 0.29831200304295924
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2417818185985415,
+            "reference": 0.1702797703310934,
+            "control": 0.44746800456443886
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.10164311128430625,
+            "reference": 0.22703969377479122,
+            "control": 0.5966240060859185
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7519582213783021,
+            "reference": 0.005917926388218856,
+            "control": 0.026065559388006043
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5047120271706887,
+            "reference": 0.01183585277643771,
+            "control": 0.052131118776012085
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.260536352582475,
+            "reference": 0.017753779164656567,
+            "control": 0.07819667816401814
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06982870926145247,
+            "reference": 0.02367170555287542,
+            "control": 0.10426223755202417
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7510074273351481,
+            "reference": 0.02179543932497181,
+            "control": 0.044711339834187035
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5025405783078116,
+            "reference": 0.04359087864994362,
+            "control": 0.08942267966837407
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25613400945633197,
+            "reference": 0.06538631797491541,
+            "control": 0.13413401950256112
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.05643535926382947,
+            "reference": 0.08718175729988721,
+            "control": 0.17884535933674814
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7472761153728256,
+            "reference": 0.06509728652041365,
+            "control": 0.06734933564904005
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49535093187773166,
+            "reference": 0.13019457304082732,
+            "control": 0.1346986712980801
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.24668372324965104,
+            "reference": 0.19529185956124093,
+            "control": 0.20204800694712016
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06973186803191364,
+            "reference": 0.2603891460816546,
+            "control": 0.26939734259616027
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7529431536387242,
+            "reference": 0.007217421092656412,
+            "control": 0.021026183305518
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5066714868378142,
+            "reference": 0.014434842185312824,
+            "control": 0.042052366611036
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.26339667592633237,
+            "reference": 0.021652263277969232,
+            "control": 0.063078549916554
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.07006306127502494,
+            "reference": 0.028869684370625644,
+            "control": 0.084104733222072
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7517019358694104,
+            "reference": 0.03470776003790178,
+            "control": 0.029242031775766005
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.503914097082065,
+            "reference": 0.06941552007580357,
+            "control": 0.058484063551532
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25811015195966586,
+            "reference": 0.10412328011370536,
+            "control": 0.087726095327298
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.0559472993954634,
+            "reference": 0.13883104015160716,
+            "control": 0.116968127103064
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7507489183426476,
+            "reference": 0.07078749999067512,
+            "control": 0.046837609473492164
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.502017397563083,
+            "reference": 0.14157499998135023,
+            "control": 0.09367521894698433
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25532839088136344,
+            "reference": 0.21236249997202528,
+            "control": 0.14051282842047647
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.056011584469846186,
+            "reference": 0.28314999996270046,
+            "control": 0.18735043789396866
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7533390340873536,
+            "reference": 0.00864156822995789,
+            "control": 0.020392133611993046
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5074591007740697,
+            "reference": 0.017283136459915784,
+            "control": 0.04078426722398609
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.26454700156358313,
+            "reference": 0.025924704689873672,
+            "control": 0.061176400835979146
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.07021987975802504,
+            "reference": 0.03456627291983156,
+            "control": 0.08156853444797219
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7520938740236752,
+            "reference": 0.04762562115984671,
+            "control": 0.026057594078385347
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5046955594642719,
+            "reference": 0.09525124231969342,
+            "control": 0.0521151881567707
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25926287277017557,
+            "reference": 0.14287686347954015,
+            "control": 0.07817278223515604
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.05607212949593653,
+            "reference": 0.19050248463938688,
+            "control": 0.10423037631354139
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.752057676643623,
+            "reference": 0.072701938902338,
+            "control": 0.04806884517362198
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5046227155502264,
+            "reference": 0.145403877804676,
+            "control": 0.09613769034724395
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25915248050528417,
+            "reference": 0.218105816707014,
+            "control": 0.14420653552086593
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.05602248037060593,
+            "reference": 0.290807755609352,
+            "control": 0.1922753806944879
+          }
+        ]
+      },
+      "selective_index": 39,
+      "selective": {
+        "remaining": 0.11986304263448916,
+        "reference": 0.033528925907447875,
+        "control": 0.10090452248685088,
+        "control_kl": 0.009823632002613797,
+        "control_kl_p95": 0.036224978321064624,
+        "top_changed": 10
+      }
+    },
+    "fresh8": {
+      "pairs": [
+        96,
+        96,
+        96
+      ],
+      "controls": [
+        128,
+        122,
+        128
+      ],
+      "orthogonal": {
+        "remaining": 0.15137700342313531,
+        "reference": 0.4874882509103165,
+        "control": 0.1268285199602509,
+        "control_kl": 0.01122313932961792,
+        "control_kl_p95": 0.0492176947902732,
+        "top_changed": 3
+      },
+      "paired": {
+        "remaining": 0.1514244847643098,
+        "reference": 0.5171868113625028,
+        "control": 0.08140774675128887,
+        "control_kl": 0.005039104839715171,
+        "control_kl_p95": 0.02251214338160137,
+        "top_changed": 4
+      },
+      "anchor": {
+        "remaining": 0.1541196909594355,
+        "reference": 0.0406277794873883,
+        "control": 0.0896320447777952,
+        "control_kl": 0.00762156978673477,
+        "control_kl_p95": 0.030586350041986596,
+        "top_changed": 4
+      },
+      "strict_index": 39,
+      "strict": {
+        "remaining": 0.15451103463552168,
+        "reference": 0.03981827573639167,
+        "control": 0.08448985877269084,
+        "control_kl": 0.006526033576759766,
+        "control_kl_p95": 0.03121698274408656,
+        "top_changed": 4
+      },
+      "search": {
+        "selected": 39,
+        "trials": [
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7475397897235548,
+            "reference": 0.006075052762175005,
+            "control": 0.03338403644669613
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.495914027634106,
+            "reference": 0.012150105524350006,
+            "control": 0.06676807289339226
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.24767914073056935,
+            "reference": 0.01822515828652501,
+            "control": 0.10015210934008839
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.07112270429471426,
+            "reference": 0.02430021104870001,
+            "control": 0.13353614578678452
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": false,
+            "remaining": 0.7491451059406478,
+            "reference": 0.031542445356948286,
+            "control": 0.13590701181585244
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.4992551394924038,
+            "reference": 0.06308489071389657,
+            "control": 0.27181402363170487
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25320330500265154,
+            "reference": 0.09462733607084488,
+            "control": 0.4077210354475572
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.07607264829676243,
+            "reference": 0.12616978142779314,
+            "control": 0.5436280472634097
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": false,
+            "remaining": 0.7475072342756909,
+            "reference": 0.0378893621320377,
+            "control": 0.14985608619402296
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49636253273574293,
+            "reference": 0.0757787242640754,
+            "control": 0.2997121723880459
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25065134316026877,
+            "reference": 0.11366808639611309,
+            "control": 0.44956825858206895
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.09010028339083345,
+            "reference": 0.1515574485281508,
+            "control": 0.5994243447760919
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7478085824873802,
+            "reference": 0.006157602526919474,
+            "control": 0.026710847060734542
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.49644863607687395,
+            "reference": 0.012315205053838946,
+            "control": 0.053421694121469084
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.2484566695872939,
+            "reference": 0.01847280758075842,
+            "control": 0.08013254118220363
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.07089486047132977,
+            "reference": 0.024630410107677893,
+            "control": 0.1068433882429382
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7484751288118207,
+            "reference": 0.03907859770490776,
+            "control": 0.04734442253887507
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.49775156781020347,
+            "reference": 0.07815719540981551,
+            "control": 0.09468884507775013
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25024950434103166,
+            "reference": 0.11723579311472326,
+            "control": 0.14203326761662521
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06942328100947698,
+            "reference": 0.15631439081963105,
+            "control": 0.18937769015550027
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7471552693989733,
+            "reference": 0.048799782832646035,
+            "control": 0.06871074115643216
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49512474701837156,
+            "reference": 0.09759956566529207,
+            "control": 0.13742148231286433
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.24641947073651224,
+            "reference": 0.1463993484979381,
+            "control": 0.2061322234692965
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.07044939981874486,
+            "reference": 0.19519913133058414,
+            "control": 0.27484296462572866
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.747661722875445,
+            "reference": 0.0069796938879449245,
+            "control": 0.021823709946329182
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.4961565422175324,
+            "reference": 0.013959387775889846,
+            "control": 0.043647419892658364
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.2480318277893749,
+            "reference": 0.020939081663834767,
+            "control": 0.06547112983898755
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.07101740270468322,
+            "reference": 0.02791877555177969,
+            "control": 0.08729483978531673
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7479072393368162,
+            "reference": 0.043919638331154816,
+            "control": 0.029515470356605327
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.4966210182935183,
+            "reference": 0.08783927666230965,
+            "control": 0.059030940713210654
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.24859925879901537,
+            "reference": 0.13175891499346445,
+            "control": 0.08854641106981599
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06980476807499734,
+            "reference": 0.17567855332461926,
+            "control": 0.11806188142642131
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7471677829558331,
+            "reference": 0.05741862414253591,
+            "control": 0.04388430148406393
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49511794823875616,
+            "reference": 0.1148372482850718,
+            "control": 0.08776860296812787
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2462646144761006,
+            "reference": 0.1722558724276077,
+            "control": 0.1316529044521918
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06908783476021833,
+            "reference": 0.22967449657014363,
+            "control": 0.1755372059362557
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7478276944371768,
+            "reference": 0.008711104313986166,
+            "control": 0.021146776176696733
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.4964866486709352,
+            "reference": 0.017422208627972332,
+            "control": 0.042293552353393465
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.24851196193306282,
+            "reference": 0.0261333129419585,
+            "control": 0.06344032853009021
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.07087925869528904,
+            "reference": 0.034844417255944664,
+            "control": 0.08458710470678693
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.747935202004795,
+            "reference": 0.045569424407287555,
+            "control": 0.027763747882049966
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.4966846401483394,
+            "reference": 0.09113884881457511,
+            "control": 0.05552749576409993
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2487281569987523,
+            "reference": 0.13670827322186266,
+            "control": 0.0832912436461499
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.07012317286093887,
+            "reference": 0.18227769762915022,
+            "control": 0.11105499152819986
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7473845775408262,
+            "reference": 0.06132795195122994,
+            "control": 0.04120471485499438
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.495554439912738,
+            "reference": 0.12265590390245988,
+            "control": 0.08240942970998875
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.24692405414224933,
+            "reference": 0.18398385585368981,
+            "control": 0.12361414456498315
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06910545229090466,
+            "reference": 0.24531180780491976,
+            "control": 0.1648188594199775
+          }
+        ]
+      },
+      "selective_index": 39,
+      "selective": {
+        "remaining": 0.15451103463552168,
+        "reference": 0.03981827573639167,
+        "control": 0.08448985877269084,
+        "control_kl": 0.006526033576759766,
+        "control_kl_p95": 0.03121698274408656,
+        "top_changed": 4
+      }
+    },
+    "audit": {
+      "pairs": [
+        96,
+        96,
+        96
+      ],
+      "controls": [
+        128,
+        127,
+        128
+      ],
+      "orthogonal": {
+        "remaining": 0.08841985506561824,
+        "reference": 0.46292934785051637,
+        "control": 0.13552602673292752,
+        "control_kl": 0.012596728078090206,
+        "control_kl_p95": 0.0549085400465002,
+        "top_changed": 9
+      },
+      "paired": {
+        "remaining": 0.08878248721853167,
+        "reference": 0.5244031368888076,
+        "control": 0.0917836200149063,
+        "control_kl": 0.00523929026298194,
+        "control_kl_p95": 0.024321691560337522,
+        "top_changed": 3
+      },
+      "anchor": {
+        "remaining": 0.08861595303195204,
+        "reference": 0.04307357148664721,
+        "control": 0.09672559918356897,
+        "control_kl": 0.008187747039932573,
+        "control_kl_p95": 0.030641129989200322,
+        "top_changed": 5
+      },
+      "strict_index": 27,
+      "strict": {
+        "remaining": 0.08871894798218567,
+        "reference": 0.03212447947534609,
+        "control": 0.09251458334771316,
+        "control_kl": 0.006215388665276131,
+        "control_kl_p95": 0.02432040206738653,
+        "top_changed": 8
+      },
+      "search": {
+        "selected": 27,
+        "trials": [
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.748377461691903,
+            "reference": 0.006528660159529795,
+            "control": 0.033842365403063034
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.4979475532224366,
+            "reference": 0.013057320319059589,
+            "control": 0.06768473080612605
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2522871811554974,
+            "reference": 0.019585980478589386,
+            "control": 0.1015270962091891
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.08461674310644497,
+            "reference": 0.026114640638119177,
+            "control": 0.13536946161225213
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": false,
+            "remaining": 0.7508826005725788,
+            "reference": 0.04936046581378777,
+            "control": 0.1493247316902857
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5036443877155623,
+            "reference": 0.09872093162757554,
+            "control": 0.2986494633805714
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2636265697994682,
+            "reference": 0.1480813974413633,
+            "control": 0.4479741950708572
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.10652969972355027,
+            "reference": 0.1974418632551511,
+            "control": 0.5972989267611428
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": false,
+            "remaining": 0.7497288084345836,
+            "reference": 0.053454800874580335,
+            "control": 0.161733859299283
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5007550195375341,
+            "reference": 0.10690960174916067,
+            "control": 0.323467718598566
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2568791742938432,
+            "reference": 0.16036440262374102,
+            "control": 0.48520157789784907
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.08824538502546311,
+            "reference": 0.21381920349832137,
+            "control": 0.646935437197132
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7475380736128733,
+            "reference": 0.0067807773035429295,
+            "control": 0.02746951503961436
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.49628216484476273,
+            "reference": 0.013561554607085859,
+            "control": 0.05493903007922872
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.24989687258242393,
+            "reference": 0.020342331910628793,
+            "control": 0.08240854511884307
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.08526752518550895,
+            "reference": 0.027123109214171725,
+            "control": 0.10987806015845744
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7480468378146896,
+            "reference": 0.06370397696895554,
+            "control": 0.04890091079806504
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49736877868196966,
+            "reference": 0.12740795393791107,
+            "control": 0.09780182159613009
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.25180327902772076,
+            "reference": 0.19111193090686662,
+            "control": 0.14670273239419512
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.08753079189125938,
+            "reference": 0.25481590787582215,
+            "control": 0.19560364319226017
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7471849088624987,
+            "reference": 0.06724291786574524,
+            "control": 0.06811263181411768
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49522691770441885,
+            "reference": 0.13448583573149048,
+            "control": 0.13622526362823537
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2467655485708576,
+            "reference": 0.20172875359723572,
+            "control": 0.20433789544235303
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.07222115935950953,
+            "reference": 0.26897167146298095,
+            "control": 0.27245052725647073
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7472455799561603,
+            "reference": 0.007734907652093981,
+            "control": 0.02378568344089912
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.49570187513051217,
+            "reference": 0.015469815304187961,
+            "control": 0.04757136688179824
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.24906460353021304,
+            "reference": 0.023204722956281943,
+            "control": 0.07135705032269736
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.08552449903558285,
+            "reference": 0.030939630608375922,
+            "control": 0.09514273376359648
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7469925595540494,
+            "reference": 0.07042046601247526,
+            "control": 0.031514925668294655
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.4951767618651465,
+            "reference": 0.14084093202495052,
+            "control": 0.06302985133658931
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2482064148776692,
+            "reference": 0.21126139803742577,
+            "control": 0.09454477700488396
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.0849534031962874,
+            "reference": 0.28168186404990103,
+            "control": 0.12605970267317862
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7463038768158836,
+            "reference": 0.07709947106602522,
+            "control": 0.04632431485597574
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.4933865698270018,
+            "reference": 0.15419894213205043,
+            "control": 0.09264862971195148
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2436852318170142,
+            "reference": 0.23129841319807565,
+            "control": 0.13897294456792722
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06946964308666483,
+            "reference": 0.30839788426410086,
+            "control": 0.18529725942390296
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.747005417058799,
+            "reference": 0.008612758023771526,
+            "control": 0.024262851966505784
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.49522541910538526,
+            "reference": 0.017225516047543053,
+            "control": 0.04852570393301156
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.2483814965707845,
+            "reference": 0.025838274071314574,
+            "control": 0.07278855589951735
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.08574700838574285,
+            "reference": 0.0344510320950861,
+            "control": 0.09705140786602313
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7466895019021782,
+            "reference": 0.07247906967116907,
+            "control": 0.031005101533972894
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49456909940234217,
+            "reference": 0.14495813934233814,
+            "control": 0.06201020306794579
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.24730577328110043,
+            "reference": 0.21743720901350724,
+            "control": 0.09301530460191869
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.08502862161931336,
+            "reference": 0.2899162786846763,
+            "control": 0.12402040613589158
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7461249293342047,
+            "reference": 0.08148577377661732,
+            "control": 0.04577038032606944
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.4930032466739041,
+            "reference": 0.16297154755323465,
+            "control": 0.09154076065213886
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2430007678405866,
+            "reference": 0.24445732132985193,
+            "control": 0.1373111409782083
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.06851223244271812,
+            "reference": 0.32594309510646924,
+            "control": 0.18308152130427777
+          }
+        ]
+      },
+      "selective_index": 27,
+      "selective": {
+        "remaining": 0.08871894798218567,
+        "reference": 0.03212447947534609,
+        "control": 0.09251458334771316,
+        "control_kl": 0.006215388665276131,
+        "control_kl_p95": 0.02432040206738653,
+        "top_changed": 8
+      }
+    }
+  },
+  "l": {
+    "test": {
+      "pairs": [
+        96,
+        80,
+        53
+      ],
+      "controls": [
+        58,
+        17,
+        46
+      ],
+      "orthogonal": {
+        "remaining": 0.19173390608363858,
+        "reference": 0.48969901355163875,
+        "control": 0.09387571651002377,
+        "control_kl": 0.025064394521011918,
+        "control_kl_p95": 0.06958691125988693,
+        "top_changed": 7
+      },
+      "paired": {
+        "remaining": 0.19182240026427988,
+        "reference": 0.4223593603613904,
+        "control": 0.04600733037293625,
+        "control_kl": 0.006232195083082142,
+        "control_kl_p95": 0.02082947495672372,
+        "top_changed": 1
+      },
+      "anchor": {
+        "remaining": 0.19524582201396934,
+        "reference": 0.16602878007035995,
+        "control": 0.12943439680428398,
+        "control_kl": 0.06645198944273357,
+        "control_kl_p95": 0.358565424062739,
+        "top_changed": 9
+      },
+      "strict_index": 3,
+      "strict": {
+        "remaining": 0.19186898186859405,
+        "reference": 0.04778040009351863,
+        "control": 0.09041858667121287,
+        "control_kl": 0.04909099351122295,
+        "control_kl_p95": 0.15613453939517385,
+        "top_changed": 9
+      },
+      "search": {
+        "selected": 3,
+        "trials": [
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.760075714714209,
+            "reference": 0.013175970188873213,
+            "control": 0.019038405526244143
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5244706565012226,
+            "reference": 0.02635194037774642,
+            "control": 0.03807681105248829
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.3034190704249219,
+            "reference": 0.03952791056661964,
+            "control": 0.05711521657873244
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.1693991747276721,
+            "reference": 0.05270388075549285,
+            "control": 0.07615362210497659
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7615602273011602,
+            "reference": 0.04047251057164411,
+            "control": 0.08323443211657766
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5279904505044428,
+            "reference": 0.08094502114328823,
+            "control": 0.16646886423315532
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.31048318481146137,
+            "reference": 0.12141753171493233,
+            "control": 0.24970329634973296
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.18125025927525193,
+            "reference": 0.16189004228657647,
+            "control": 0.33293772846631065
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": false,
+            "remaining": 0.7704887059630359,
+            "reference": 0.0594691313600037,
+            "control": 0.10795834046882705
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.546488328205729,
+            "reference": 0.1189382627200074,
+            "control": 0.21591668093765412
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.339101666975403,
+            "reference": 0.1784073940800111,
+            "control": 0.32387502140648117
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.2065773198049754,
+            "reference": 0.2378765254400148,
+            "control": 0.4318333618753082
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7608184836398991,
+            "reference": 0.013178286504399159,
+            "control": 0.019483833474142814
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5259131248490627,
+            "reference": 0.026356573008798317,
+            "control": 0.03896766694828563
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.30531876706349365,
+            "reference": 0.03953485951319747,
+            "control": 0.05845150042242845
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.16955697846480267,
+            "reference": 0.05271314601759664,
+            "control": 0.07793533389657126
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7619538330157722,
+            "reference": 0.036555281586211866,
+            "control": 0.07361540566820021
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5286033245846118,
+            "reference": 0.07311056317242373,
+            "control": 0.14723081133640042
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.31071448846719585,
+            "reference": 0.1096658447586356,
+            "control": 0.22084621700460066
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.1787168134004402,
+            "reference": 0.1462211263448475,
+            "control": 0.29446162267280085
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7694587195800374,
+            "reference": 0.051248510383731107,
+            "control": 0.09645062046868223
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5438729421952562,
+            "reference": 0.10249702076746221,
+            "control": 0.19290124093736447
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.333456396464548,
+            "reference": 0.15374553115119335,
+            "control": 0.28935186140604674
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.1955834717217759,
+            "reference": 0.20499404153492443,
+            "control": 0.38580248187472893
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7618446624237541,
+            "reference": 0.013953278214986889,
+            "control": 0.022470919187818333
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5279066101313634,
+            "reference": 0.02790655642997377,
+            "control": 0.044941838375636665
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.30795177880712193,
+            "reference": 0.04185983464496065,
+            "control": 0.067412757563455
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.1698647014944939,
+            "reference": 0.05581311285994755,
+            "control": 0.08988367675127333
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.761667862473225,
+            "reference": 0.03695421316573,
+            "control": 0.05232243058636412
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5274910337760649,
+            "reference": 0.07390842633146,
+            "control": 0.10464486117272821
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.3071263159822515,
+            "reference": 0.11086263949719,
+            "control": 0.15696729175909233
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.1684555801646125,
+            "reference": 0.14781685266292,
+            "control": 0.20928972234545642
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7656456666594688,
+            "reference": 0.04973029013412532,
+            "control": 0.07296663596541846
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5352029174912704,
+            "reference": 0.09946058026825064,
+            "control": 0.1459332719308369
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.31731156305788105,
+            "reference": 0.14919087040237594,
+            "control": 0.21889990789625535
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.17013724563312593,
+            "reference": 0.19892116053650127,
+            "control": 0.2918665438616738
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7608539652055645,
+            "reference": 0.017835364549802314,
+            "control": 0.02641975516916227
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5259820402146456,
+            "reference": 0.03567072909960463,
+            "control": 0.05283951033832454
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.3054096442124775,
+            "reference": 0.053506093649406956,
+            "control": 0.07925926550748681
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.16956588341386292,
+            "reference": 0.07134145819920926,
+            "control": 0.10567902067664907
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7610458020240435,
+            "reference": 0.04430534138882206,
+            "control": 0.048649025955772585
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5260014057964144,
+            "reference": 0.08861068277764413,
+            "control": 0.09729805191154517
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.30407285042264715,
+            "reference": 0.13291602416646617,
+            "control": 0.14594707786731773
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.16290847483009513,
+            "reference": 0.17722136555528825,
+            "control": 0.19459610382309034
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7633198932549398,
+            "reference": 0.06250666382537513,
+            "control": 0.05720198666003506
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.530278445730896,
+            "reference": 0.12501332765075027,
+            "control": 0.11440397332007012
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.30921499268975744,
+            "reference": 0.1875199914761254,
+            "control": 0.17160595998010517
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.1609760992532383,
+            "reference": 0.25002665530150053,
+            "control": 0.22880794664014023
+          }
+        ]
+      },
+      "selective_index": 3,
+      "selective": {
+        "remaining": 0.19186898186859405,
+        "reference": 0.04778040009351863,
+        "control": 0.09041858667121287,
+        "control_kl": 0.04909099351122295,
+        "control_kl_p95": 0.15613453939517385,
+        "top_changed": 9
+      }
+    },
+    "fresh8": {
+      "pairs": [
+        96,
+        62,
+        55
+      ],
+      "controls": [
+        72,
+        18,
+        46
+      ],
+      "orthogonal": {
+        "remaining": 0.18676900678163477,
+        "reference": 0.48704088391442235,
+        "control": 0.09574810347685328,
+        "control_kl": 0.02478088553962043,
+        "control_kl_p95": 0.06560359689873978,
+        "top_changed": 5
+      },
+      "paired": {
+        "remaining": 0.18800428021561502,
+        "reference": 0.4159100946250044,
+        "control": 0.0553057283945926,
+        "control_kl": 0.00978327151609353,
+        "control_kl_p95": 0.02904739346422919,
+        "top_changed": 5
+      },
+      "anchor": {
+        "remaining": 0.19790277855305788,
+        "reference": 0.19611269227083322,
+        "control": 0.1600589737170565,
+        "control_kl": 0.05837135188848031,
+        "control_kl_p95": 0.15697339801899976,
+        "top_changed": 8
+      },
+      "strict_index": 39,
+      "strict": {
+        "remaining": 0.19708154779796047,
+        "reference": 0.07543861408749923,
+        "control": 0.11132124004013805,
+        "control_kl": 0.03759926943960122,
+        "control_kl_p95": 0.10209683006986008,
+        "top_changed": 6
+      },
+      "search": {
+        "selected": 39,
+        "trials": [
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.748635250860056,
+            "reference": 0.011102074394287295,
+            "control": 0.01962303788777489
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5047159511396228,
+            "reference": 0.02220414878857459,
+            "control": 0.03924607577554978
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.28783738032685285,
+            "reference": 0.03330622318286188,
+            "control": 0.058869113663324674
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.21163940409633727,
+            "reference": 0.04440829757714918,
+            "control": 0.07849215155109956
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7464221978232797,
+            "reference": 0.03158775283886897,
+            "control": 0.05059589365810877
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.49982174431571796,
+            "reference": 0.06317550567773794,
+            "control": 0.10119178731621754
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.27933319899792636,
+            "reference": 0.09476325851660693,
+            "control": 0.15178768097432635
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.20435722966941933,
+            "reference": 0.12635101135547588,
+            "control": 0.2023835746324351
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7475234840928277,
+            "reference": 0.05328939840675336,
+            "control": 0.08887412420025617
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5023621899472804,
+            "reference": 0.10657879681350672,
+            "control": 0.17774824840051234
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.28412890007009545,
+            "reference": 0.1598681952202601,
+            "control": 0.26662237260076854
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.20946537940558269,
+            "reference": 0.21315759362701345,
+            "control": 0.3554964968010247
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7489545315953672,
+            "reference": 0.010758566127347213,
+            "control": 0.018378843740930153
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5053230074465104,
+            "reference": 0.021517132254694427,
+            "control": 0.03675768748186031
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.28854003946185813,
+            "reference": 0.03227569838204164,
+            "control": 0.055136531222790455
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.21129346405137506,
+            "reference": 0.04303426450938885,
+            "control": 0.07351537496372061
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7467917513829222,
+            "reference": 0.0303359360539997,
+            "control": 0.04373789269050047
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5005196662425021,
+            "reference": 0.0606718721079994,
+            "control": 0.08747578538100094
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2801179199655035,
+            "reference": 0.09100780816199912,
+            "control": 0.1312136780715014
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.20380446095327692,
+            "reference": 0.1213437442159988,
+            "control": 0.17495157076200188
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7478267039007878,
+            "reference": 0.04815166059849983,
+            "control": 0.06907349521788417
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5027829828811576,
+            "reference": 0.09630332119699966,
+            "control": 0.13814699043576834
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.28396803767902107,
+            "reference": 0.1444549817954995,
+            "control": 0.20722048565365253
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.20684809574253993,
+            "reference": 0.19260664239399933,
+            "control": 0.27629398087153667
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7500287323001714,
+            "reference": 0.010792825703061792,
+            "control": 0.015852451319185876
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.507366300895513,
+            "reference": 0.021585651406123584,
+            "control": 0.03170490263837175
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.290916469155293,
+            "reference": 0.03237847710918537,
+            "control": 0.04755735395755762
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.21018702505140752,
+            "reference": 0.04317130281224717,
+            "control": 0.0634098052767435
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7482006246777064,
+            "reference": 0.03423859031621746,
+            "control": 0.031082114036381354
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5032023167815886,
+            "reference": 0.06847718063243491,
+            "control": 0.06216422807276271
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2832405171205986,
+            "reference": 0.10271577094865238,
+            "control": 0.09324634210914404
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.20209411555329332,
+            "reference": 0.13695436126486984,
+            "control": 0.12432845614552542
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7489562914274723,
+            "reference": 0.05502240935645532,
+            "control": 0.036122279646558765
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.504707077279171,
+            "reference": 0.11004481871291064,
+            "control": 0.07224455929311752
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.285273767039086,
+            "reference": 0.16506722806936597,
+            "control": 0.10836683893967629
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.2022157050868106,
+            "reference": 0.22008963742582127,
+            "control": 0.14448911858623506
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7524894768566777,
+            "reference": 0.015551181062035737,
+            "control": 0.014362468118581285
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5120520954172512,
+            "reference": 0.03110236212407147,
+            "control": 0.02872493623716257
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.2964301046174027,
+            "reference": 0.0466535431861072,
+            "control": 0.04308740435574386
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.20799227939251974,
+            "reference": 0.06220472424814295,
+            "control": 0.057449872474325134
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.75230729302241,
+            "reference": 0.040650418847705795,
+            "control": 0.02714890144458117
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5110664453194961,
+            "reference": 0.08130083769541159,
+            "control": 0.05429780288916234
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.2926908696737874,
+            "reference": 0.12195125654311739,
+            "control": 0.08144670433374351
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.1985028063060663,
+            "reference": 0.16260167539082318,
+            "control": 0.10859560577832468
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7527893088427338,
+            "reference": 0.06585055922683151,
+            "control": 0.0304535408913103
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.512006122496615,
+            "reference": 0.13170111845366303,
+            "control": 0.0609070817826206
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.293897223359279,
+            "reference": 0.19755167768049453,
+            "control": 0.0913606226739309
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.19841287453375175,
+            "reference": 0.26340223690732606,
+            "control": 0.1218141635652412
+          }
+        ]
+      },
+      "selective_index": 39,
+      "selective": {
+        "remaining": 0.19708154779796047,
+        "reference": 0.07543861408749923,
+        "control": 0.11132124004013805,
+        "control_kl": 0.03759926943960122,
+        "control_kl_p95": 0.10209683006986008,
+        "top_changed": 6
+      }
+    },
+    "audit": {
+      "pairs": [
+        96,
+        78,
+        61
+      ],
+      "controls": [
+        41,
+        31,
+        28
+      ],
+      "orthogonal": {
+        "remaining": 0.19397079358053315,
+        "reference": 0.488889540694911,
+        "control": 0.09367745826852936,
+        "control_kl": 0.027554704889820175,
+        "control_kl_p95": 0.0630158313899757,
+        "top_changed": 3
+      },
+      "paired": {
+        "remaining": 0.19423899121452068,
+        "reference": 0.41145353474911966,
+        "control": 0.04116968071045117,
+        "control_kl": 0.0037282237082059714,
+        "control_kl_p95": 0.008873941560856833,
+        "top_changed": 1
+      },
+      "anchor": {
+        "remaining": 0.19402174417915088,
+        "reference": 0.14000732520099063,
+        "control": 0.08855137721600509,
+        "control_kl": 0.034233126829756357,
+        "control_kl_p95": 0.08905981151232985,
+        "top_changed": 2
+      },
+      "strict_index": 3,
+      "strict": {
+        "remaining": 0.19471281188757267,
+        "reference": 0.040000807321971726,
+        "control": 0.05933147689921504,
+        "control_kl": 0.012074845137964361,
+        "control_kl_p95": 0.029982560880204796,
+        "top_changed": 2
+      },
+      "search": {
+        "selected": 27,
+        "trials": [
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7656655041832352,
+            "reference": 0.010664430027815265,
+            "control": 0.01617644261148728
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5365408518658766,
+            "reference": 0.02132886005563053,
+            "control": 0.03235288522297456
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.32387847145863013,
+            "reference": 0.031993290083445786,
+            "control": 0.04852932783446184
+          },
+          {
+            "rank": 1,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.19315071823946683,
+            "reference": 0.04265772011126106,
+            "control": 0.06470577044594912
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7645725191909997,
+            "reference": 0.03223587825051866,
+            "control": 0.04455738042759216
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5335353388975079,
+            "reference": 0.06447175650103731,
+            "control": 0.08911476085518431
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.3166487995417331,
+            "reference": 0.09670763475155596,
+            "control": 0.13367214128277646
+          },
+          {
+            "rank": 2,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.17717406779294143,
+            "reference": 0.12894351300207463,
+            "control": 0.17822952171036863
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7662061100544023,
+            "reference": 0.050853269600495826,
+            "control": 0.058262457962189144
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5379815660086422,
+            "reference": 0.10170653920099165,
+            "control": 0.11652491592437829
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.32719579282325134,
+            "reference": 0.15255980880148748,
+            "control": 0.17478737388656743
+          },
+          {
+            "rank": 4,
+            "ridge": 0.005,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.19992640524221453,
+            "reference": 0.2034130784019833,
+            "control": 0.23304983184875658
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7659830302228315,
+            "reference": 0.010714088371737217,
+            "control": 0.015667019599384793
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5371534534705206,
+            "reference": 0.02142817674347444,
+            "control": 0.031334039198769585
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.3246713568485315,
+            "reference": 0.03214226511521166,
+            "control": 0.04700105879815438
+          },
+          {
+            "rank": 1,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.1932950458160542,
+            "reference": 0.04285635348694888,
+            "control": 0.06266807839753917
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7649385886394904,
+            "reference": 0.029238554769257963,
+            "control": 0.036962595559647864
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5342819822670135,
+            "reference": 0.058477109538515926,
+            "control": 0.07392519111929573
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.3177712645224268,
+            "reference": 0.08771566430777387,
+            "control": 0.1108877866789436
+          },
+          {
+            "rank": 2,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.17803107687371209,
+            "reference": 0.11695421907703185,
+            "control": 0.14785038223859145
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7664464909947687,
+            "reference": 0.048271111703848193,
+            "control": 0.05001033016170949
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5383999988419843,
+            "reference": 0.09654222340769641,
+            "control": 0.10002066032341898
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.3275713747942033,
+            "reference": 0.1448133351115446,
+            "control": 0.1500309904851285
+          },
+          {
+            "rank": 4,
+            "ridge": 0.05,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.1993127292792436,
+            "reference": 0.19308444681539277,
+            "control": 0.20004132064683797
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.76698647647358,
+            "reference": 0.011986346122364589,
+            "control": 0.015415832237701224
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5390899575813881,
+            "reference": 0.023972692244729178,
+            "control": 0.030831664475402448
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.32718371263746715,
+            "reference": 0.03595903836709376,
+            "control": 0.04624749671310367
+          },
+          {
+            "rank": 1,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.19380880641436007,
+            "reference": 0.047945384489458356,
+            "control": 0.061663328950804897
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7658865086461055,
+            "reference": 0.02921500397837838,
+            "control": 0.027828861936082198
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5360193352959021,
+            "reference": 0.05843000795675676,
+            "control": 0.055657723872164395
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.31969321396429196,
+            "reference": 0.08764501193513514,
+            "control": 0.0834865858082466
+          },
+          {
+            "rank": 2,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.17675750014467517,
+            "reference": 0.11686001591351353,
+            "control": 0.11131544774432879
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7665897486429246,
+            "reference": 0.04977217588652801,
+            "control": 0.03631030092863304
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5379445176532677,
+            "reference": 0.09954435177305603,
+            "control": 0.07262060185726608
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.32430446195874846,
+            "reference": 0.14931652765958403,
+            "control": 0.10893090278589912
+          },
+          {
+            "rank": 4,
+            "ridge": 0.5,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.18715523675244006,
+            "reference": 0.19908870354611205,
+            "control": 0.14524120371453217
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.766092323495328,
+            "reference": 0.018215493671356612,
+            "control": 0.015873844585068412
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5373643322725655,
+            "reference": 0.036430987342713224,
+            "control": 0.03174768917013683
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": true,
+            "remaining": 0.3249445067097003,
+            "reference": 0.05464648101406983,
+            "control": 0.04762153375520524
+          },
+          {
+            "rank": 1,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": true,
+            "remaining": 0.1933467575230596,
+            "reference": 0.07286197468542645,
+            "control": 0.06349537834027366
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7652372668365549,
+            "reference": 0.037516812854342906,
+            "control": 0.026995568774769267
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": true,
+            "remaining": 0.5343784967946241,
+            "reference": 0.07503362570868582,
+            "control": 0.053991137549538534
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.31609636164151494,
+            "reference": 0.11255043856302877,
+            "control": 0.0809867063243078
+          },
+          {
+            "rank": 2,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.1692857660142895,
+            "reference": 0.15006725141737165,
+            "control": 0.10798227509907707
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.25,
+            "eligible": true,
+            "remaining": 0.7657211578224152,
+            "reference": 0.06305300172299051,
+            "control": 0.02992021642669016
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.5,
+            "eligible": false,
+            "remaining": 0.5352330569576677,
+            "reference": 0.12610600344598102,
+            "control": 0.05984043285338032
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 0.75,
+            "eligible": false,
+            "remaining": 0.31691734122646104,
+            "reference": 0.18915900516897155,
+            "control": 0.08976064928007048
+          },
+          {
+            "rank": 4,
+            "ridge": 5.0,
+            "strength": 1.0,
+            "eligible": false,
+            "remaining": 0.16797446016075754,
+            "reference": 0.25221200689196205,
+            "control": 0.11968086570676063
+          }
+        ]
+      },
+      "selective_index": 27,
+      "selective": {
+        "remaining": 0.19535415579817209,
+        "reference": 0.046221660142806965,
+        "control": 0.061020818238002816,
+        "control_kl": 0.014813959011578897,
+        "control_kl_p95": 0.036506290140120634,
+        "top_changed": 2
+      }
+    }
+  }
+}
