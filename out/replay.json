@@ -1,0 +1,14 @@
+[
+  {
+    "tag": "s",
+    "count": 2640,
+    "max_loss_difference": 5.040552113477759e-07,
+    "top1_mismatches": 0
+  },
+  {
+    "tag": "l",
+    "count": 2640,
+    "max_loss_difference": 3.133003030342252e-07,
+    "top1_mismatches": 0
+  }
+]

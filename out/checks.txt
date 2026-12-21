@@ -1,0 +1,15 @@
+test_batch (__main__.TestCueLattice.test_batch) ... ok
+test_independent_transformer (__main__.TestCueLattice.test_independent_transformer) ... ok
+test_invalid (__main__.TestCueLattice.test_invalid) ... ok
+test_manifest (__main__.TestCueLattice.test_manifest) ... ok
+test_parameters (__main__.TestCueLattice.test_parameters) ... ok
+test_replay_all_lengths (__main__.TestCueLattice.test_replay_all_lengths) ... ok
+test_stopping_rule (__main__.TestCueLattice.test_stopping_rule) ... ok
+test_summary (__main__.TestCueLattice.test_summary) ... ok
+test_support_is_causal (__main__.TestCueLattice.test_support_is_causal) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 6.779s
+
+OK
+Model checks on ['s', 'l']
