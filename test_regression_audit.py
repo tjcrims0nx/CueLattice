@@ -1,5 +1,13 @@
 import unittest
-from regression_audit import audit
+from pathlib import Path
+from regression_audit import audit as audit_with_manifest
+
+# Preserve the original seven cases and assertions; supply the sealed test roster.
+MANIFEST = (Path(__file__).parent / "tests/fixtures/regression-audit-manifest.json").read_bytes()
+MANIFEST_SHA256 = "17f8437c6e57706d1e085c6c693d11a68ddb17b8c9a313010c46d1668db1105b"
+
+def audit(rows):
+    return audit_with_manifest(rows, MANIFEST, MANIFEST_SHA256)
 
 def row(category, base=True, candidate=True):
     return dict(category=category, case_id=category, seed=1,
