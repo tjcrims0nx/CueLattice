@@ -1,0 +1,123 @@
+{
+  "model": "karpathy/tinyllamas stories15M",
+  "model_sha256": "cd590644d963867a2b6e5a1107f51fad663c41d79c149fbecbbb1f95fa81f49a",
+  "quota": {
+    "train": 32,
+    "validation": 24,
+    "test": 32
+  },
+  "sources": [
+    {
+      "id": 45,
+      "title": "Anne of Green Gables",
+      "url": "https://www.gutenberg.org/cache/epub/45/pg45.txt",
+      "sha256": "89a5e9fb2e0bb44562a969785385366f94e1da736aebee7d9cdf459eb0b5f9f6",
+      "split": "train"
+    },
+    {
+      "id": 146,
+      "title": "A Little Princess",
+      "url": "https://www.gutenberg.org/cache/epub/146/pg146.txt",
+      "sha256": "004c4e47ab69973d8e8b164e950b9d77fd605a4ee8a42ce6a87fe42ab4c9fe21",
+      "split": "train"
+    },
+    {
+      "id": 74,
+      "title": "The Adventures of Tom Sawyer",
+      "url": "https://www.gutenberg.org/cache/epub/74/pg74.txt",
+      "sha256": "74d77384b123a6360db9ab58463cff8b38df8525fbdc6000c81ee388e1f3cf10",
+      "split": "train"
+    },
+    {
+      "id": 17396,
+      "title": "The Secret Garden",
+      "url": "https://www.gutenberg.org/cache/epub/17396/pg17396.txt",
+      "sha256": "438e61f5639bbe77d8730516944a312f4bb0704d59a36b6b8d57a7b66457bcae",
+      "split": "train"
+    },
+    {
+      "id": 84,
+      "title": "Frankenstein",
+      "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+      "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "split": "train"
+    },
+    {
+      "id": 98,
+      "title": "A Tale of Two Cities",
+      "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+      "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+      "split": "train"
+    },
+    {
+      "id": 120,
+      "title": "Treasure Island",
+      "url": "https://www.gutenberg.org/cache/epub/120/pg120.txt",
+      "sha256": "5bc08275eacea8640b1aa185c645283bb8c564d7b23df6b03437d229b4fc6ebd",
+      "split": "train"
+    },
+    {
+      "id": 1400,
+      "title": "Great Expectations",
+      "url": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+      "split": "train"
+    },
+    {
+      "id": 76,
+      "title": "Adventures of Huckleberry Finn",
+      "url": "https://www.gutenberg.org/cache/epub/76/pg76.txt",
+      "sha256": "d617a37aa7ae1e1a93dcde2634db2bccb86824e31e29a55230bdbf77d6872d59",
+      "split": "validation"
+    },
+    {
+      "id": 1184,
+      "title": "The Count of Monte Cristo",
+      "url": "https://www.gutenberg.org/cache/epub/1184/pg1184.txt",
+      "sha256": "99245b8f3f6b637a3670d37305bb1ba52003f05797b6638571562999fd623f9c",
+      "split": "validation"
+    },
+    {
+      "id": 514,
+      "title": "Little Women",
+      "url": "https://www.gutenberg.org/cache/epub/514/pg514.txt",
+      "sha256": "36831477b339dbcd7e7206119d77e9e58b9727ef3c299d1a1dc4446e1db97850",
+      "split": "validation"
+    },
+    {
+      "id": 2701,
+      "title": "Moby Dick",
+      "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+      "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+      "split": "validation"
+    },
+    {
+      "id": 699,
+      "title": "David Copperfield",
+      "url": "https://www.gutenberg.org/cache/epub/699/pg699.txt",
+      "sha256": "cee186a5534e116399aa2eacef276869b0e786f48c772e2e26cae4b75b93589c",
+      "split": "test"
+    },
+    {
+      "id": 1260,
+      "title": "Jane Eyre",
+      "url": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+      "sha256": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631",
+      "split": "test"
+    },
+    {
+      "id": 768,
+      "title": "Wuthering Heights",
+      "url": "https://www.gutenberg.org/cache/epub/768/pg768.txt",
+      "sha256": "e533fe750589f0421d5d744576315f5c2b9b0d69e981179ea0551bbf134c5e02",
+      "split": "test"
+    },
+    {
+      "id": 244,
+      "title": "A Study in Scarlet",
+      "url": "https://www.gutenberg.org/cache/epub/244/pg244.txt",
+      "sha256": "8bbec71f9fa9c2acc9afe9be70560ca5f65c1bc95ef5af8252e9097f8d012497",
+      "split": "test"
+    }
+  ]
+}
