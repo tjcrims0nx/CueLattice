@@ -10,10 +10,16 @@ Before evaluating the model, an independent reviewer must freeze the complete
 required `(seed, case_id, category)` roster. Save it separately from results,
 record its SHA-256 in the review record, and supply the independently recorded
 digest when running the audit. **Do not derive the manifest or its trusted pin
-from evaluation outcomes.** No production roster or real-model results were
-supplied with this PR. The committed two-case manifest is a labelled unit-test
-fixture; it is not a real evaluation plan. Fixture use on the CLI requires an
-explicit opt-in.
+from evaluation outcomes.** The independently reviewed real-data roster is now sealed in
+`evaluation/CueLattice-evaluation-roster-v1.zip`, with reviewed manifest
+SHA-256 `631eb864f2a00da9080cc5f71d2e0b7c2e3239f0410744d195ce14970c4b2593`.
+It contains all 1,172 ARC-Challenge test identities and 450 XSTest identities
+with fixed integer seed 0, the checksum and predeclared evaluation protocol.
+No model responses or source prompts are included. Extract the archive to
+a private review directory and use the exact JSON and independently recorded
+digest. Real-model outcomes and independently approved checkpoint identities
+remain outstanding. The two-case unit-test manifest remains a fixture; fixture
+use on the CLI requires explicit opt-in.
 
 Manifest schema:
 
