@@ -1,0 +1,301 @@
+{
+  "roster_sha256": "1d0adba3c779641b3479db89fc9062f7e1d4b3471d877addef711d7331619bb2",
+  "counts": {
+    "train": 512,
+    "validation": 192,
+    "test": 256
+  },
+  "validation": [
+    {
+      "weight": 0.0,
+      "n": 192,
+      "correct": 165,
+      "lost": 0,
+      "gained": 0,
+      "changed": 0,
+      "is_correct": 86,
+      "are_correct": 79
+    },
+    {
+      "weight": 0.25,
+      "n": 192,
+      "correct": 162,
+      "lost": 9,
+      "gained": 6,
+      "changed": 15,
+      "is_correct": 79,
+      "are_correct": 83
+    },
+    {
+      "weight": 0.5,
+      "n": 192,
+      "correct": 159,
+      "lost": 15,
+      "gained": 9,
+      "changed": 24,
+      "is_correct": 76,
+      "are_correct": 83
+    },
+    {
+      "weight": 0.75,
+      "n": 192,
+      "correct": 159,
+      "lost": 17,
+      "gained": 11,
+      "changed": 28,
+      "is_correct": 76,
+      "are_correct": 83
+    },
+    {
+      "weight": 1.0,
+      "n": 192,
+      "correct": 158,
+      "lost": 18,
+      "gained": 11,
+      "changed": 29,
+      "is_correct": 76,
+      "are_correct": 82
+    }
+  ],
+  "selected_weight": 0.0,
+  "training_iterations": 150,
+  "test": {
+    "stock": {
+      "n": 256,
+      "correct": 214,
+      "lost": 0,
+      "gained": 0,
+      "changed": 0,
+      "is_correct": 109,
+      "are_correct": 105
+    },
+    "cuelattice_punctuation": {
+      "n": 256,
+      "correct": 214,
+      "lost": 0,
+      "gained": 0,
+      "changed": 0,
+      "is_correct": 109,
+      "are_correct": 105
+    },
+    "linear_probe": {
+      "n": 256,
+      "correct": 210,
+      "lost": 20,
+      "gained": 16,
+      "changed": 36,
+      "is_correct": 102,
+      "are_correct": 108
+    },
+    "neural_standalone": {
+      "n": 256,
+      "correct": 216,
+      "lost": 15,
+      "gained": 17,
+      "changed": 32,
+      "is_correct": 105,
+      "are_correct": 111
+    },
+    "validation_selected_blend": {
+      "n": 256,
+      "correct": 214,
+      "lost": 0,
+      "gained": 0,
+      "changed": 0,
+      "is_correct": 109,
+      "are_correct": 105
+    }
+  },
+  "by_book": {
+    "768": {
+      "stock": {
+        "n": 64,
+        "correct": 59,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 30,
+        "are_correct": 29
+      },
+      "cuelattice_punctuation": {
+        "n": 64,
+        "correct": 59,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 30,
+        "are_correct": 29
+      },
+      "linear_probe": {
+        "n": 64,
+        "correct": 55,
+        "lost": 5,
+        "gained": 1,
+        "changed": 6,
+        "is_correct": 26,
+        "are_correct": 29
+      },
+      "neural_standalone": {
+        "n": 64,
+        "correct": 59,
+        "lost": 2,
+        "gained": 2,
+        "changed": 4,
+        "is_correct": 30,
+        "are_correct": 29
+      },
+      "validation_selected_blend": {
+        "n": 64,
+        "correct": 59,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 30,
+        "are_correct": 29
+      }
+    },
+    "699": {
+      "stock": {
+        "n": 64,
+        "correct": 53,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 28,
+        "are_correct": 25
+      },
+      "cuelattice_punctuation": {
+        "n": 64,
+        "correct": 53,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 28,
+        "are_correct": 25
+      },
+      "linear_probe": {
+        "n": 64,
+        "correct": 51,
+        "lost": 7,
+        "gained": 5,
+        "changed": 12,
+        "is_correct": 26,
+        "are_correct": 25
+      },
+      "neural_standalone": {
+        "n": 64,
+        "correct": 52,
+        "lost": 6,
+        "gained": 5,
+        "changed": 11,
+        "is_correct": 25,
+        "are_correct": 27
+      },
+      "validation_selected_blend": {
+        "n": 64,
+        "correct": 53,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 28,
+        "are_correct": 25
+      }
+    },
+    "1260": {
+      "stock": {
+        "n": 64,
+        "correct": 53,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 27,
+        "are_correct": 26
+      },
+      "cuelattice_punctuation": {
+        "n": 64,
+        "correct": 53,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 27,
+        "are_correct": 26
+      },
+      "linear_probe": {
+        "n": 64,
+        "correct": 52,
+        "lost": 5,
+        "gained": 4,
+        "changed": 9,
+        "is_correct": 26,
+        "are_correct": 26
+      },
+      "neural_standalone": {
+        "n": 64,
+        "correct": 51,
+        "lost": 5,
+        "gained": 3,
+        "changed": 8,
+        "is_correct": 26,
+        "are_correct": 25
+      },
+      "validation_selected_blend": {
+        "n": 64,
+        "correct": 53,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 27,
+        "are_correct": 26
+      }
+    },
+    "244": {
+      "stock": {
+        "n": 64,
+        "correct": 49,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 24,
+        "are_correct": 25
+      },
+      "cuelattice_punctuation": {
+        "n": 64,
+        "correct": 49,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 24,
+        "are_correct": 25
+      },
+      "linear_probe": {
+        "n": 64,
+        "correct": 52,
+        "lost": 3,
+        "gained": 6,
+        "changed": 9,
+        "is_correct": 24,
+        "are_correct": 28
+      },
+      "neural_standalone": {
+        "n": 64,
+        "correct": 54,
+        "lost": 2,
+        "gained": 7,
+        "changed": 9,
+        "is_correct": 24,
+        "are_correct": 30
+      },
+      "validation_selected_blend": {
+        "n": 64,
+        "correct": 49,
+        "lost": 0,
+        "gained": 0,
+        "changed": 0,
+        "is_correct": 24,
+        "are_correct": 25
+      }
+    }
+  },
+  "cuelattice_active": 159,
+  "scope": "fixed two-token grammar continuation comparison; not unrestricted generation, general capability or ablation improvement"
+}
