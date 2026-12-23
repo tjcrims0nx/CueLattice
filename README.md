@@ -17,6 +17,24 @@ Edit a local transformer projection, compare it with the untouched model, and re
 
 **Evidence status** — NumPy tests cover two pretrained story models. The local chat integration and checkpoint export are experimental. No guardrail bypass rate or tenfold behavioral gain has been established. The earlier [prediction study](PREDICTION.md) is separate.
 
+## Recent research update · December 22, 2026
+
+**Merged research:** [PR #1](https://github.com/tjcrims0nx/CueLattice/pull/1) adds the context-chord, selective comparison, temporal, grammar and margin experiment suites. The existing default runner is unchanged. The recorded merge verification passed 74/74 local unit tests, five experiment checksum manifests and four evidence-verification commands. This is software and evidence-integrity verification, not a new full-model benchmark.
+
+**Neural grammar experiment (research only):** [PR #3](https://github.com/tjcrims0nx/CueLattice/pull/3) records a frozen-model grammar pilot with 960 real prose cases across 16 distinct books (512 train, 192 validation, 256 held-out test). The scorer is restricted to the observed two-choice grammar task; it is not a demonstrated improvement to the general ablation method.
+
+| Comparison | Validation | Held-out test |
+|---|---:|---:|
+| Stock model | 165/192 | 214/256 (83.59%) |
+| Neural grammar scorer | 158/192 | 216/256 (84.38%) |
+| Validation-selected stock-only blend | 165/192 | 214/256 (83.59%) |
+
+The neural scorer gained 17 initially incorrect test answers but lost 15 initially correct ones, a net gain of two (+0.78 percentage points). Training reached its iteration cap without convergence. Validation rejected every nonzero blend. **Decision: do not integrate the neural scorer into the default code.** No pretrained weights changed and no reliable improvement in ablation performance has been established.
+
+**Independent regression audit:** [PR #2](https://github.com/tjcrims0nx/CueLattice/pull/2) remains a separate draft with a pinned 1,622-case evaluation roster and [99 passing hosted validator tests](https://github.com/tjcrims0nx/CueLattice/actions/runs/51142456100). Actual full-model outcomes remain unverified. Passing audit-code tests do not establish model safety or capability gains.
+
+[Explore the recorded neural research demo](https://cuelattice-demo.vercel.app/research.html). The dashboard presents measured experimental outcomes, not a live neural model.
+
 ## Quick start
 
 Run from the repository root with Python 3.12. The small model is bundled. The bootstrap command retrieves the 15M checkpoint and tokenizer and checks their hashes.
