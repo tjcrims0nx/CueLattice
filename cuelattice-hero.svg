@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="355" viewBox="0 0 860 355" role="img" aria-labelledby="title desc">
+<title id="title">CueLattice — Measure the signal</title>
+<desc id="desc">A violet and cyan animated neon landscape, with flowing light, an orbiting neural lattice emblem and a perspective grid.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d1e"/><stop offset=".62" stop-color="#131a35"/><stop offset="1" stop-color="#080d1e"/></linearGradient>
+  <radialGradient id="violet"><stop stop-color="#802bff" stop-opacity=".40"/><stop offset="1" stop-color="#802bff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="cyan"><stop stop-color="#1de9d0" stop-opacity=".18"/><stop offset="1" stop-color="#1de9d0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".44" stop-color="#e3bdff"/><stop offset=".54" stop-color="#9b53e7"/><stop offset="1" stop-color="#e5b8ff"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#e9a7ff"/><stop offset=".5" stop-color="#b77aff"/><stop offset="1" stop-color="#54f0e2"/></linearGradient>
+  <linearGradient id="beam"><stop stop-color="#b77aff" stop-opacity="0"/><stop offset=".5" stop-color="#d8a4ff"/><stop offset="1" stop-color="#6df9f3" stop-opacity="0"/></linearGradient>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#080d1e" stop-opacity="0"/><stop offset="1" stop-color="#080d1e" stop-opacity=".62"/></linearGradient>
+  <clipPath id="clip"><rect width="860" height="355" rx="20"/></clipPath>
+  <clipPath id="floorclip"><rect x="0" y="241" width="860" height="114"/></clipPath>
+  <style>
+    .stream { animation: stream 12s linear infinite; }
+    .stream.two { animation-delay: -4s; }
+    .stream.three { animation-delay: -8s; }
+    .aura { animation: aura 7s ease-in-out infinite alternate; transform-origin: 680px 140px; }
+    .orbit { animation: orbit 14s linear infinite; transform-origin: 680px 144px; }
+    .pulse { animation: pulse 4s ease-in-out infinite; }
+    .grid-motion { animation: floorflow 4s linear infinite; }
+    @keyframes stream { from { transform: translateY(-300px); opacity:0; } 18% {opacity:.25} 82% {opacity:.25} to { transform:translateY(400px); opacity:0 } }
+    @keyframes aura { from { transform:scale(.88);opacity:.66 } to { transform:scale(1.16);opacity:1 } }
+    @keyframes orbit { to { transform:rotate(360deg) } }
+    @keyframes pulse { 0%,100%{opacity:.55} 50%{opacity:1} }
+    @keyframes floorflow { from{transform:translateY(-18px)}to{transform:translateY(18px)} }
+    @media (prefers-reduced-motion:reduce) { .stream,.aura,.orbit,.pulse,.grid-motion { animation:none!important; } }
+  </style>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="860" height="355" fill="url(#bg)"/>
+  <ellipse class="aura" cx="680" cy="142" rx="290" ry="210" fill="url(#violet)"/>
+  <ellipse cx="820" cy="245" rx="230" ry="155" fill="url(#cyan)"/>
+  <g stroke="url(#beam)" stroke-width="2" opacity=".2">
+    <path class="stream" d="M-140 390L980 -80"/>
+    <path class="stream two" d="M-140 390L980 -80"/>
+    <path class="stream three" d="M-140 390L980 -80"/>
+  </g>
+  <g clip-path="url(#floorclip)" opacity=".34" stroke="#b77aff" fill="none">
+    <path d="M650 241L-500 355M650 241L-150 355M650 241L120 355M650 241L340 355M650 241L530 355M650 241L650 355M650 241L775 355M650 241L940 355M650 241L1200 355"/>
+    <g class="grid-motion"><path d="M0 244H860 M0 248H860 M0 254H860 M0 263H860 M0 276H860 M0 293H860 M0 315H860 M0 345H860 M0 378H860" stroke-width="1"/></g>
+  </g>
+  <rect x="0" y="241" width="860" height="114" fill="url(#floor)"/>
+  <path d="M0 241H860" stroke="url(#beam)" opacity=".35"/>
+  <g transform="translate(680 144)">
+    <circle r="99" fill="none" stroke="#5d307e" stroke-width="1" stroke-dasharray="2 7"/>
+    <circle r="82" fill="#15203e" fill-opacity=".68" stroke="#ab75f9" stroke-opacity=".45"/>
+    <circle r="68" fill="none" stroke="#5c347d"/>
+  </g>
+  <g class="orbit" fill="none" stroke-linecap="round">
+    <path d="M680 45 A99 99 0 0 1 771 104" stroke="#e6a7ff" stroke-width="2.5"/>
+    <path d="M680 243 A99 99 0 0 1 589 184" stroke="#55f4e0" stroke-width="2.5"/>
+    <circle cx="771" cy="104" r="4.5" fill="#f4c2ff" stroke="none"/>
+    <circle cx="589" cy="184" r="4.5" fill="#55f4e0" stroke="none"/>
+  </g>
+  <g transform="translate(632 96) scale(.96)">
+    <path fill="#111a31" stroke="#b77aff" stroke-width="2" d="M50 3 91 26v48L50 97 9 74V26Z"/>
+    <g stroke="url(#chrome)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M50 19 77 35v30L50 81 23 65V35Z M50 19V81M23 35l54 30M77 35 23 65"/>
+      <g fill="#efd5ff" stroke-width="1.2">
+        <circle cx="50" cy="19" r="3.8"/><circle cx="50" cy="81" r="3.8"/><circle cx="23" cy="35" r="3.8"/><circle cx="77" cy="35" r="3.8"/><circle cx="23" cy="65" r="3.8"/><circle cx="77" cy="65" r="3.8"/>
+      </g>
+      <circle class="pulse" cx="50" cy="50" r="7" fill="#54f0e2" stroke="#e5faff" stroke-width="2"/>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <circle class="pulse" cx="49" cy="45" r="4" fill="#54f0e2"/>
+    <text x="62" y="50" fill="#c0aed7" font-size="11" font-weight="650" letter-spacing="2">OPENMIND / EXPERIMENTAL MODEL RESEARCH</text>
+    <text x="44" y="111" font-size="41" font-weight="850" letter-spacing="3" fill="#f7f3ff">CUELATTICE</text>
+    <text x="44" y="157" font-size="42" font-weight="750" fill="url(#accent)">Measure the</text>
+    <text x="44" y="200" font-size="42" font-weight="750" fill="url(#accent)">signal.</text>
+    <text x="46" y="230" fill="#c9bddb" font-size="13" letter-spacing="1.5">NEURAL ANALYSIS · EVALUATION · MODEL BEHAVIOR</text>
+    <text x="46" y="315" fill="#bb8aff" font-size="12" font-weight="700" letter-spacing="3">OPENMIND</text>
+    <text x="46" y="332" fill="#a99cba" font-size="10" letter-spacing="2">RESEARCH ECOSYSTEM</text>
+    <text x="814" y="321" text-anchor="end" fill="#8faea8" font-size="10" letter-spacing="1.4">TJCRIMS0NX / GITHUB</text>
+  </g>
+</g>
+<rect x=".8" y=".8" width="858.4" height="353.4" rx="19" fill="none" stroke="url(#accent)" stroke-opacity=".48" stroke-width="1.6"/>
+</svg>

@@ -1,4 +1,4 @@
-![OpenMind CueLattice](CueLattice.png)
+![OpenMind CueLattice — Measure the signal](cuelattice-hero.svg)
 
 # CueLattice · Ablation and abliteration
 
